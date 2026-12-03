@@ -1,0 +1,11 @@
+# build output
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+__pycache__/
+.DS_Store
+
+# your own signing (see Config/Signing.example.xcconfig)
+Config/Signing.xcconfig

@@ -1,0 +1,8 @@
+// Build settings for the Clicky target. To build for your own iPhone, copy Signing.example.xcconfig to
+// Signing.xcconfig (git ignores it) and set your Apple team and a bundle identifier of your own.
+PRODUCT_BUNDLE_IDENTIFIER = com.example.clicky
+DEVELOPMENT_TEAM =
+// A higher memory limit from iOS, so a 48 MP develop has room (free Apple IDs get it too)
+CODE_SIGN_ENTITLEMENTS = Config/Clicky.entitlements
+
+#include? "Signing.xcconfig"
